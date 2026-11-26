@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Manajemen File Excel — Laravel</title>
+    <title> Selamat Datang di Aplikasi Manajemen File Excel — Laravel</title>
     <style>
         :root {
             --primary: #15803d;
